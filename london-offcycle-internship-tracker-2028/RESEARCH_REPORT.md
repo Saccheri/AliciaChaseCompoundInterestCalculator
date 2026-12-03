@@ -21,7 +21,7 @@ A tracker claimed that Ardea Partners would open a London spring internship for 
 | `build_tracker.py` | Rebuilds the workbook from the notes in that script. |
 | This report | Shortlists, calendar, alerts, and the limits of the search. |
 
-The master has 90 rows: 53 written from pages that were opened or closely quoted, and 37 extra rows parsed from a public Hublr dump and marked as secondary. Category counts: A 0, B 5, C 11, D 44, E 30.
+The master has 102 rows: 65 written from pages that were opened or closely quoted, and 37 extra rows parsed from a public Hublr dump and marked as secondary. Category counts: A 0, B 7, C 12, D 47, E 36. A later pass on the same day added Baird, UBS, Q5, L'Oréal, Frontier's London long intern, IQVIA's 2024 health-economics intern, Candesic, PAI's ESG intern, and the VML and LVMH Beauty roles that had been left out.
 
 Categories:
 
@@ -45,17 +45,21 @@ https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/
 
 ## Recurring or standing programmes
 
-These five are Category B.
+These seven are Category B.
 
 1. **Macquarie off-cycle internships.** Three to six months, year-round, in London and four other European cities. Final-year students, gap-year students and recent graduates. This is the programme that already matches a graduate who can start when a team has work. The separate Macquarie graduate programme is 12 months from July 2027 and its published window was 1 September to 30 October 2026. That one does not fit. https://www.macquarie.com/uk/en/careers/graduates-and-interns.html
 
-2. **Arma Partners, February and September intakes.** Six months. Recent graduates. Interviews in November for February and in May for September. The February 2027 round was open by 1 October 2026 and closed at 17:00 BST on 22 October 2026. A previous M&A or financial-services internship is essential. Your Rethink Research internship is unlikely to clear that bar. https://www.armapartners.com/careers/internship/
+2. **Arma Partners, February and September intakes.** Six months. Recent graduates. Interviews in November for February and in May for September. The February 2027 round was open by 1 October 2026 and closed at 17:00 BST on 22 October 2026. A LinkedIn post dated 2 March 2026 said the September 2026 intake was open and closed at 17:00 GMT on 20 March 2026. That post was not re-opened in the follow-up. A previous M&A or financial-services internship is essential. Your Rethink Research internship is unlikely to clear that bar. https://www.armapartners.com/careers/internship/
 
 3. **Barclays Quantitative Finance Associate off-cycle, London.** Three to six months. Master’s or higher in a STEM subject, completed or in the final year. Python, C++ or Java. The 2027 page went live on 4 September 2026. The 2026 programme’s deadline was 19 January 2026. Start dates are confirmed to successful candidates and are not printed. An MEng may satisfy “master’s”. Ask before assuming it does. Reference JR-0000124685. https://search.jobs.barclays/job/london/quantitative-finance-associate-off-cycle-internship-programme-2027-london/13015/100174976080
 
 4. **Morgan Stanley Quantitative Finance off-cycle, London.** Six to nine months. People who have already graduated are named. The 2027 page requires a master’s or PhD and a graduation in 2026 or 2027. The 2026 cycle closed on 28 November 2025. The open 2027 page does not give a start month, so it is not a 2028 vacancy. A nine-month stint from January would run past September. https://morganstanley.tal.net/vx/mobile-0/brand-0/candidate/so/pm/1/pl/1/opp/21636-2027-Quantitative-Finance-Off-Cycle-Internship-London/en-GB
 
 5. **Sector & Segment, Consulting Analyst, six months.** Standing London life-sciences research and strategy internship. No return-to-university line. Pay is not stated, so confirm it is paid. They want scientific literacy as well as commercial sense. Email a CV and cover letter to careers@sectorandsegment.com. https://sectorandsegment.com/career/consulting-analyst-6-months-internship-programme/
+
+6. **UBS off-cycle, UK and EMEA.** Three to twelve months, typically six, paid, and explicitly outside summer. No finance degree is required. A 2:1 in the first degree is. The page says you are in the last two years of the degree, or graduating within six months of the start. A summer 2027 graduation is inside that rule for a start up to about December 2027, and outside it for April 2028. Applications typically start opening in August. https://www.ubs.com/global/en/careers/early-careers/off-cycle-internship-program.html
+
+7. **Baird, London off-cycle intern analyst.** Six months, January to June or July to December. The page says applications open in Winter 2027 and does not say which January that feeds. The header is for penultimate and final-year students. The FAQ says the off-cycle is best suited to graduates and final-year students who already have banking experience, and recommends one or two finance internships, ideally investment banking. Any degree is accepted. Contact europetalentacquisition@rwbaird.com before assuming a gap year qualifies. https://www.bairdcareers.com/internships/global-investment-banking-intern-programme-europe/
 
 Cairneagle is close to this list and is Category C, because the documents disagree. The Greenhouse advert for 2027 offered a **six-month February placement** and a **two-month July placement**, and then said the process was closed. The FAQ says applications open in August, the priority deadline is 25 October, applications may continue to mid-December, and intern hires are a two-month July placement, while February and September starts belong to the permanent graduate programme. Watch the next advert rather than the FAQ alone. Consulting experience is not required. A 2:1 is. https://www.cairneagle.com/work-with-us/careers-faqs/
 
@@ -81,9 +85,9 @@ The order is fit for a 2027 engineering-mathematics graduate, not firm fame. Sev
 
 9. **Cairneagle February six-month intern, if it is repeated.** High fit if the next advert matches the Greenhouse text rather than the two-month FAQ line. Applications have opened in August.
 
-10. **Christian Dior Couture, Management Controller, London head office, six months.** Published 20 September 2026. Beginner level. Finance experience is a plus, not a requirement. Excel, basic accounting and SAP. The page says both “start date 10.12.2026” and “available to start by 5 October 2026”. Graduate status is not explicit. This is the best verified luxury-finance example, and it is a 2026 seat. https://www.lvmh.com/en/join-us/our-job-offers/CDC15204
+10. **Christian Dior Couture, Management Controller, London head office, six months.** Published 20 September 2026. Beginner level. Finance experience is a plus, not a requirement. Excel, basic accounting and SAP. The page says both “start date 10.12.2026” and “available to start by 5 October 2026”. Graduate status is not explicit. Bright Network also has a 2025 cycle of the same title, six months from mid-June 2025, so the title has appeared twice with different months. This is the best verified luxury-finance example, and neither cycle is a 2028 seat. https://www.lvmh.com/en/join-us/our-job-offers/CDC15204
 
-11. **Chanel, Finance and ESG Performance Management intern, London, 5.5 months.** Written for a recent graduate in finance, accounting, data or a related field. Power BI, Fabric, introductory SQL. Posted 15 October 2026. Business of Fashion listed a close of 13 November 2026. Start month not stated.
+11. **Chanel, Finance and ESG Performance Management intern, London, 5.5 months.** Written for a recent graduate in finance, accounting, data or a related field. Power BI, Fabric, introductory SQL. Posted 15 October 2026. A full read of the Business of Fashion page recorded a close of 23 October 2026. An earlier snippet of the same URL said 13 November 2026. The later full read is used. Start month not stated.
 
 12. **Weatherden, Data Science Intern, Pharma and Biotech, London.** Python or R. Recent graduates included. The published lengths are **12 weeks or 12 months**, so it fails the duration rule unless they agree something else. Worth asking. Posted 7 November 2026. https://weatherden.bamboohr.com/careers/33
 
@@ -107,7 +111,7 @@ The order is fit for a 2027 engineering-mathematics graduate, not firm fame. Sev
 
 22. **BBVA, Engineering and AI Operations, London, minimum six months from January 2027.** Engineering graduate, Python or VBA, AI tools. Posted 2 December 2026. Too early for you. Spanish is highly valued. Useful as evidence that some banks post a January internship only a few weeks ahead.
 
-23. **UBS Investment Bank Quants off-cycle, London.** A tracker says six months, April to September, deadline 30 September 2026. The employer page was not opened. Jorb’s programme paraphrase says candidates are in the last two years of a degree or graduating within six months of the start, and that applications often start appearing in August.
+23. **UBS off-cycle programme.** Now read on UBS’s own page. See the Category B list. The six-month-from-graduation rule is the constraint, and it is stricter than a tracker paraphrase. A separate London job, number 354148, is a 10-week January 2027 internship for penultimate or final-year students. That is not the long programme.
 
 24. **Indefi, Corporate Strategy, London, six months from January 2027.** Engineering is accepted. At least one strategy, M&A, banking, asset-management or private-equity experience is required. Too early, and the experience bar is real.
 
@@ -127,19 +131,21 @@ The order is fit for a 2027 engineering-mathematics graduate, not firm fame. Sev
 
 ### Healthcare, pharmaceuticals and biotech
 
-Strongest verified trails: Sector & Segment, Weatherden (wrong lengths), Costello Medical (likely three months), Guggenheim healthcare banking (wrong graduation year), and university posts that were PhD-level or outside London.
+Strongest verified trails: Sector & Segment, Candesic’s 3–9 month description (pay and city unstated), Weatherden (wrong lengths), Costello Medical (a UK analyst/medical writer copy was three months at £27,050 pro rata in London, with a discretionary extension), Guggenheim healthcare banking (wrong graduation year), and university posts that were PhD-level or outside London.
 
-Not found as a verified London four-to-six-month graduate internship: IQVIA, ZS, Putnam, Lumanity, OPEN Health, AstraZeneca, GSK, Roche, Isomorphic Labs, DeepMind, BenevolentAI, the Francis Crick Institute, the Institute of Cancer Research, Cancer Research UK. Absence from this file means this search did not verify a suitable vacancy. It does not prove they never hire.
+IQVIA did run one six-month paid London health-economics internship, requisition R1402668, deadline 5pm GMT on 26 January 2024, for someone studying for or recently finished a postgraduate degree in health economics. The Talentify URL is now a 404. An engineering mathematics MEng is not the degree that advert asked for, and one 2024 cycle is not a recurring programme.
+
+Not found as a verified London four-to-six-month graduate internship: ZS, Putnam, Lumanity, OPEN Health, AstraZeneca, GSK, Roche, Isomorphic Labs, DeepMind, BenevolentAI, the Francis Crick Institute, the Institute of Cancer Research, Cancer Research UK. Absence from this file means this search did not verify a suitable vacancy. It does not prove they never hire.
 
 Oxford computational cancer research assistant posts were real, short, and in Oxford. UCL cancer-genomics posts that were open around this date wanted a PhD and ran for 15 months or three years.
 
 ### Finance
 
-The verified graduate-friendly quantitative routes are Macquarie, Barclays and Morgan Stanley. Advisory and private-equity off-cycles are numerous in trackers and often fail on experience, a 2027 start, or an unopened employer page. Arma is the clearest recurring February internship and the clearest experience bar.
+The verified graduate-friendly quantitative routes are Macquarie, Barclays and Morgan Stanley. UBS is the same family, with a written rule that the start must fall within six months of graduation. Baird’s six-month London off-cycle names graduates in the FAQ and also tells penultimate-year students they can apply. Advisory and private-equity off-cycles are numerous in trackers and often fail on experience, a 2027 start, or an unopened employer page. Arma is the clearest recurring February internship and the clearest experience bar. Its September 2026 round closed on 20 March 2026, so that intake is recruited in the spring, not in the autumn with the February intake.
 
 ### Consulting
 
-Arthur D. Little and Compass Lexecon are the best quantitative matches. Cairneagle is the one with a published August calendar. L.E.K.’s London board on 3 December 2026 showed a summer associate internship closing on 3 January 2027. The three-to-six-month internships on that board were Munich and Wroclaw, not London. Frontier’s long internships in an open-roles list were Paris and Dublin.
+Arthur D. Little and Compass Lexecon are the best quantitative matches. Cairneagle is the one with a published August calendar. L.E.K.’s London board on 3 December 2026 showed a summer associate internship closing on 3 January 2027. The three-to-six-month internships on that board were Munich and Wroclaw, not London. Frontier did advertise a London long-term economic analyst intern of 5–6 months, requisition JR10239, with a deadline of 18 November 2026. The Glassdoor copy requires an economics-focused bachelor’s and master’s. An earlier open-roles list that named only Paris and Dublin is a different fact. Q5 has a live London research-analyst internship for graduates, 12 weeks from 6 September 2027. It is open, and it is too short. FTI’s 2027 Capital Markets internship in London was six months and, on the Bright Network copy, only for someone still studying.
 
 ### Data, AI and marketing analytics
 
@@ -149,9 +155,11 @@ Ekimetrics is the standout. BNP’s Data & AI Lab is the banking version and the
 
 Verified analytical internships: Dior management control, and Chanel finance-and-ESG data. Chanel also hired an FP&A controller intern and a transfer-pricing data analyst. The transfer-pricing role was a graduate job preferring one to two years of experience, not a short internship.
 
-No verified London four-to-six-month finance or data internship was found for L’Oréal, Estée Lauder, Puig, Charlotte Tilbury, Burberry or Coty. Coty roles in the search results that were analytical were in Amsterdam. LVMH’s London list included a 12-month finance intern in a tracker, which is too long, and the employer page for that title was not opened.
+L’Oréal’s London finance industrial placement is six months from Monday 4 January 2027, at White City, paid £26,950 a year. Applications opened on 9 October and the deadline is rolling. It is only for a second-year student on a placement course. The page tells graduates to look at graduate roles. Reference 257951. https://careers.loreal.com/en/job/london/finance-industrial-placement-2027-january-start-six-month-duration/3456/45753681344
 
-VML’s junior commercial analyst and LVMH Beauty’s junior HR controller and data analyst were not re-found as fixed-term internships. They are not in the master.
+No verified London four-to-six-month finance or data internship for someone who has already graduated was found at Estée Lauder, Puig, Charlotte Tilbury, Burberry or Coty. Coty roles in the search results that were analytical were in Amsterdam, or were 12- and 13-month student placements. LVMH Beauty’s January 2027 London cohort, including a Dior retail analyst intern, was described as one year.
+
+VML’s junior commercial analyst is in the master as Category D. The employer page does not say whether the contract is fixed-term. LVMH Beauty’s junior HR controller and data analyst, offer SSCPC02583, is permanent and asks for about three years’ experience.
 
 ## Calendar for 2027 and early 2028
 
@@ -161,12 +169,14 @@ VML’s junior commercial analyst and LVMH Beauty’s junior HR controller and d
 | January–May 2027 | Finish the degree. Do not plan to start a six-month job. Use the time for Excel, Python and a health-economics primer. |
 | June 2027 | Email the flexible employers: Sector & Segment, Solon, Weatherden, and watch Compass Lexecon and Deepki for a new intern advert. State January or February 2028 and a four-to-six-month end before September 2028. |
 | July 2027 | Weekly checks: Macquarie off-cycle, Chanel Workday, LVMH job offers, jobs.ac.uk. |
-| August 2027 | Cairneagle has opened in August. Secondary sources say UBS and PJT January off-cycles also start appearing around August. |
+| Now, December 2026 | Q5’s 12-week London research internship for graduates, starting 6 September 2027, is open. It does not meet the four-to-six-month brief. https://apply.workable.com/j/B3EBDBBC51 |
+| August 2027 | Cairneagle has opened in August. UBS’s own page says UK and EMEA off-cycle applications typically start opening in August. A summer 2027 graduate is inside UBS’s six-month rule only until about December 2027. |
 | September 2027 | First serious application month. Arma was public by early October last cycle. ADL posted in late October. Barclays quant went live on 4 September. |
 | 1–25 October 2027 | Highest-risk month. Arma closed on 22 October 2026. Cairneagle’s priority date is 25 October. Ekimetrics closed on 30 October 2026. Chanel’s ESG intern was posted on 15 October 2026. |
 | November 2027 | Arma says it interviews in November for February. Some bank deadlines run later. The Barclays 2026 quant deadline was 19 January. |
 | December 2027 | Cairneagle may still read late applications, with weaker priority. Structured February internships are mostly filled. |
-| January–April 2028 | Fixed-term analyst and research-assistant adverts appear one to eight weeks before a start. This is the right window for jobs.ac.uk, PharmiWeb and LinkedIn, and the wrong window for Arma or Ekimetrics if those cycles repeat. |
+| January–April 2028 | Fixed-term analyst and research-assistant adverts appear one to eight weeks before a start. This is the right window for jobs.ac.uk, PharmiWeb and LinkedIn, and the wrong window for Arma or Ekimetrics if those cycles repeat. Baird says its London off-cycle applications open in Winter 2027, without naming the year of the January start. |
+| February–March 2028 | If Arma repeats the September intake, the last cycle was recruited in March. The September 2026 round closed at 17:00 GMT on 20 March 2026. That intake still requires an M&A or financial-services internship. |
 
 ## Search alerts
 
@@ -229,20 +239,23 @@ Write in June 2027, with dates, rather than a generic CV.
 - Cairneagle, once the August 2027 page is up, if the six-month option is back
 - Chanel and Dior London finance talent teams, only with a short note of interest, not a demand for a role that is not advertised
 - Macquarie early careers, for an off-cycle start in January or February 2028
-- PAI Partners, if another London six-month data or ESG intern is posted
+- PAI Partners. An ESG internship page was still up on 3 December 2026: six months, paid, central London, recent undergraduates and recent postgraduates. One year of work experience is desired. https://careers.paipartners.com/o/esg-internship-london-6-months
+- Candesic, via the careers page, asking whether a graduated engineering-mathematics candidate can do four to six months in London from January 2028. https://candesic.com/careers/
+- Baird, europetalentacquisition@rwbaird.com, asking whether Winter 2027 applications cover a January 2028 start and whether a graduate without a banking internship can be considered
+- UBS early careers in August 2027, and only for a start within six months of the graduation date
 
 ## Coverage and limits
 
-Pages opened or closely read on 3 December 2026 included Arma, Arthur D. Little job 2181, Ekimetrics Lever and its form, Indefi, Sector & Segment, Macquarie, Morgan Stanley’s 2027 quant page, Barclays’ 2027 quant page, Cairneagle’s FAQ, intern page and Greenhouse advert, Dior on LVMH, Deepki, PAI DealCloud, Rothschild’s 2027 Global Advisory page, and L.E.K.’s European vacancy board.
+Pages opened or closely read on 3 December 2026 included Arma, Arthur D. Little job 2181, Ekimetrics Lever and its form, Indefi, Sector & Segment, Macquarie, Morgan Stanley’s 2027 quant page, Barclays’ 2027 quant page, Cairneagle’s FAQ, intern page and Greenhouse advert, Dior on LVMH, Deepki, PAI DealCloud, PAI’s ESG internship, Rothschild’s 2027 Global Advisory page, L.E.K.’s European vacancy board, Baird’s European intern page, UBS’s off-cycle programme page, Q5’s autumn 2027 Workable advert, L’Oréal’s London finance placement, and Candesic’s careers page.
 
 Job text was also taken from ACCA and other reposts for ADL Innovation, from Workday-derived copies for Compass Lexecon and Chanel, from Times Appointments for BBVA, from eFinancialCareers for Evercore, from jobs.ac.uk and a UCL copy for research posts, and from Bright Network for closed Chanel 2026 roles.
 
 Tracker pages read, and used only with that label, included Jorb’s London off-cycle index, Inroad’s UK list, GoRizzume’s list dated 3 December 2026, and a Hublr opportunities extract. Their “opened” dates are often the day the tracker first saw a job. They are not application opening dates unless the note says the employer printed them.
 
-Searches that did not produce a verified suitable London vacancy included L’Oréal, Estée Lauder, Puig, Charlotte Tilbury, Coty analytical roles in London, IQVIA, ZS, Putnam, Lumanity, Crick, ICR, and a broad HEOR six-month query. Vertex’s HEOR intern in a Glassdoor extract was about ten weeks and the printed dates contradicted each other. Intuitive’s HEOR intern required a return to university and was 10–12 weeks.
+Searches that did not produce a verified suitable London vacancy for a graduated engineering-mathematics student included Estée Lauder, Puig, Charlotte Tilbury, Coty analytical roles in London, ZS, Putnam, Lumanity, Crick, ICR, and a broad HEOR six-month query. L’Oréal’s six-month London finance placement is real and student-only. IQVIA’s six-month London health-economics intern is a closed 2024 advert for a health-economics postgraduate. Vertex’s HEOR intern in a Glassdoor extract was about ten weeks and the printed dates contradicted each other. Intuitive’s HEOR intern required a return to university and was 10–12 weeks. Frontier’s Workday page for the London long intern returned HTTP 429. The description used is the Glassdoor copy.
 
 LinkedIn, Gradcracker, Handshake, NHS Jobs, PharmiWeb, Nature Careers and Wellfound were not browsed behind logins. No login or anti-bot control was bypassed. Some Workday pages returned a summary rather than every field. Missing facts are marked Unknown.
 
-The file does not contain 150 fully described vacancies. Ninety rows were supported without inventing eligibility. Pushing to 150 would have meant turning tracker firm names into fake job descriptions. Banking off-cycles are over-represented in the secondary rows because those trackers are built for that market. The primary rows were weighted toward consulting, data, healthcare and luxury for that reason.
+The file does not contain 150 fully described vacancies. One hundred and two rows were supported without inventing eligibility. Pushing to 150 would have meant turning tracker firm names into fake job descriptions. Banking off-cycles are over-represented in the secondary rows because those trackers are built for that market. The primary rows were weighted toward consulting, data, healthcare and luxury for that reason.
 
 Rebuild the workbook with `python3 build_tracker.py` in this folder after any edit to the source list.
